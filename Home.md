@@ -1,1 +1,5 @@
-Welcome to the ros_hats wiki!
+# Overview
+
+# Setup
+This content requires eROS.  Go here for an overview of eROS: https://github.com/dgitz/eROS/wiki
+Then follow setup instructions here: https://github.com/dgitz/eROS/wiki/Device-Deployment
