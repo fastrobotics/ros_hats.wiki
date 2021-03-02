@@ -3,4 +3,4 @@
 * [Usage](https://github.com/dgitz/ros_hats/wiki/Usage)
 * Hats
   * [Relay Hats](https://github.com/dgitz/ros_hats/wiki/Relay-Hats)
-  * [PWM/Servo Hats]https://github.com/dgitz/ros_hats/wiki/PWMHats)
+  * [PWM/Servo Hats](https://github.com/dgitz/ros_hats/wiki/PWMHats)
