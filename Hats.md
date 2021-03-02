@@ -12,6 +12,11 @@ Every "Hat" in the "ros_hats" repo works by the following:
 ## Port
 
 ## Hat
+Current Hats Defined:
+- PWMHat
+- RelayHat
+
+### How the Hat works
 - A Hat is instantiated for each unique Hat configured/installed on the Raspberry Pi.
 - When the Hat is initialized, it will create all Ports and Channels.
 - It will also perform any other hardware setup it needs to do to connect to the physical Hat (I2C initialization, gpio pin setup, etc).
