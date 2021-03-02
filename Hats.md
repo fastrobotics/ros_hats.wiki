@@ -7,9 +7,18 @@ Every "Hat" in the "ros_hats" repo works by the following:
 - The "HatNode" is a ROS Node that acts as a container for all the Hats.
 
 ## Channel
+A Channel can be thought of as a physical pin on the Hat.  Current supported types of Channels:
+- Digital
+- PWM: A special type of Digital Channel with a limited range of values.
+- Analog
 
+A Channel also has a Direction assigned.  Supported directions:
+- Input
+- Output
+- Input/Output (Future)
 
 ## Port
+- A Port is merely a collection of similarly defined Channels.
 
 ## Hat
 Current Hats Defined:
