@@ -13,44 +13,44 @@ A Terminal Hat currently supports the following features:
  			"Type": "TerminalHat",
  			"Model": "Standard",
  			"Capability": "GPIO",
-            "UseDefaultConfig": false,
-            "Ports": [{
-                "Name":"DigitalOutput",
-                "Type":"DIGITAL",
-                "Direction":"OUTPUT",
-                "Channels": [{
-                    "ChannelName": "ChannelA",
- 						"Type": "DIGITAL",
- 						"Direction": "OUTPUT",
-                        "PinNumber": 5,
-                        "DefaultValue": 0,
- 					    "MinValue": 0,
- 					    "MaxValue": 1
-                    }]
-                },{
+ 			"UseDefaultConfig": false,
+ 			"Ports": [{
+ 				"Name": "DigitalOutput",
+ 				"Type": "DIGITAL",
+ 				"Direction": "OUTPUT",
+ 				"Channels": [{
+ 					"ChannelName": "ChannelA",
+ 					"Type": "DIGITAL",
+ 					"Direction": "OUTPUT",
+ 					"PinNumber": 5,
+ 					"DefaultValue": 0,
+ 					"MinValue": 0,
+ 					"MaxValue": 1
+ 				}]
+ 			}, {
  				"Name": "DigitalInput",
-                "Type":"DIGITAL",
-                "Direction":"INPUT",
+ 				"Type": "DIGITAL",
+ 				"Direction": "INPUT",
  				"Channels": [{
  						"ChannelName": "PPS",
  						"Type": "DIGITAL",
  						"Direction": "INPUT",
-                        "PinNumber": 7,
-                        "DefaultValue": 0,
- 					    "MinValue": 0,
- 					    "MaxValue": 1
+ 						"PinNumber": 7,
+ 						"DefaultValue": 0,
+ 						"MinValue": 0,
+ 						"MaxValue": 1
  					},
-                    {
+ 					{
  						"ChannelName": "ChannelB",
  						"Type": "DIGITAL",
  						"Direction": "INPUT",
-                        "PinNumber": 31,
-                        "DefaultValue": 0,
- 					    "MinValue": 0,
- 					    "MaxValue": 1
- 					}]
-                }]
-            
- 		}
+ 						"PinNumber": 31,
+ 						"DefaultValue": 0,
+ 						"MinValue": 0,
+ 						"MaxValue": 1
+ 					}
+ 				]
+ 			}]
+
 ```
 # Troubleshooting
