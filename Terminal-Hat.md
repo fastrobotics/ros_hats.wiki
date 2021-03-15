@@ -6,7 +6,14 @@ A Terminal Hat currently supports the following features:
 - 1 Digital Output Port that can be configured with as many digital output pins as needed/available on a Raspberry Pi.  
 - 1 Digital Input Port that can be configured with a many as 16 digital input pins that uses interrupts to publish ROS topics.  NOTE: Due to the usage of the WiringPi Library, the ROS publisher will ONLY publish when the interrupt is fired.  As the interrupts are currently configured all for RISING EDGE, that means that that the ROS publishers for these pins will always publish "True" values.  Essentially these ROS Publishers should only be used as "trigger" messages and not "latched" messages.
 
-# Sample Configuration
+# Configuration
+
+## Parameters
+* ChannelName: A user defined string to call the channel.  The published/subscribed topic will be of the form: /<HOSTNAME>/<PORTNAME>/<CHANNELNAME>
+* PinNumber: The Physical pin number on the device.  For the Terminal Hat, this will be 1-40 for the 2x20 Raspberry Pi Connectors.
+
+## Sample Configuration
+
 ```json
 "TerminalHat1": {
  			"Parent": "DevModule1",
