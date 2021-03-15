@@ -1,6 +1,11 @@
 # Terminal Hat
 A Terminal Hat is essentially the "top" hat of a Raspberry Pi that has all terminal pins broken out.  It may not even be a real physical "Hat".
 
+# Warnings
+* Only 1 Instance of the Terminal Hat should be ran on a device.  This is ensured by the following:
+  * Only 1 "TerminalHat" defined per device in json configuration.
+  * Only launching 1 "hat_node" per device.  As the "hat_node" is designed to support multiple hats, this is appropriate.
+
 # Features
 A Terminal Hat currently supports the following features:
 - 1 Digital Output Port that can be configured with as many digital output pins as needed/available on a Raspberry Pi.  
