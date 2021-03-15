@@ -51,6 +51,7 @@ A Terminal Hat currently supports the following features:
  					}
  				]
  			}]
+              }
 
 ```
 # Troubleshooting
