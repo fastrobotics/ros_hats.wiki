@@ -10,6 +10,10 @@ Currently Supported Relay Hats:
 - You need fix your permissions on the user account.  You should be able to run `i2cdetect -y 1` without any sudo access.
 - Make sure you have the right groups on your account:  `dialout i2c gpio`
 
+## Error: hat_node not able to initialize ServoHat:
+ERROR: Device: <DeviceName> System: ROVER Subsystem: ROBOT_CONTROLLER Component: GPIO Type: COMMUNICATIONS Message: INITIALIZING_ERROR Description: Unable to Start Servo Hat at Address: <Some Address>
+- Check that nothing else is conflicting with I2C pins.  This includes the Terminal Hat configuration.
+- Perform a reboot of the device.  After rebooting, do: `i2cdetect -y 1`.  At least 2 addresses should show up.  If there are 0, there is still likely a pin conflict somewhere.
 # Future Features
 - Support non-standard configuration: configurable default values
 - Support multiple connected hats
