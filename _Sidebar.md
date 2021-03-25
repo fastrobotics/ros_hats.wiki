@@ -1,6 +1,7 @@
 * [Home](https://github.com/dgitz/ros_hats/wiki)
 * [Releases](https://github.com/dgitz/ros_hats/wiki/Releases)
 * [Usage](https://github.com/dgitz/ros_hats/wiki/Usage)
+* [Configuration](https://github.com/dgitz/ros_hats/wiki/Configuration)
 * [Hats](https://github.com/dgitz/ros_hats/wiki/Hats)
   * [Terminal Hat](https://github.com/dgitz/ros_hats/wiki/Terminal-Hat)
   * [Relay Hats](https://github.com/dgitz/ros_hats/wiki/Relay-Hats)
