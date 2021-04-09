@@ -1,5 +1,7 @@
 # Overview
 
+[API Documentation](https://dgitz.github.io/ros_hats/index.html)
+
 # Setup
 This content requires eROS.  
 [Go here for an overview of eROS](https://github.com/dgitz/eROS/wiki).\
