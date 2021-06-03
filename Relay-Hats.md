@@ -6,47 +6,42 @@ Currently Supported Relay Hats:
 ## Sample Configuration
 ```json
 "RelayHat1": {
-			"Parent": "BuildServer1",
-			"Type": "RelayHat",
-			"Model": "RPi Relay Hat",
-			"Capability": "GPIO",
-			"UseDefaultConfig": true,
-			"Ports": [
-				{
-					"Name": "Port0",
-					"Type": "DIGITAL",
-					"Direction": "OUTPUT",
-					"Channels": [
-						{
-							"ChannelName": "26",
-							"Type": "DIGITAL",
-							"Direction": "OUTPUT",
-							"PinNumber": 0,
-							"DefaultValue": 0,
-							"MinValue": 0,
-							"MaxValue": 1
-						},
-						{
-							"ChannelName": "20",
-							"Type": "DIGITAL",
-							"Direction": "OUTPUT",
-							"PinNumber": 1,
-							"DefaultValue": 0,
-							"MinValue": 0,
-							"MaxValue": 1
-						},
-						{
-							"ChannelName": "21",
-							"Type": "DIGITAL",
-							"Direction": "OUTPUT",
-							"PinNumber": 2,
-							"DefaultValue": 0,
-							"MinValue": 0,
-							"MaxValue": 1
-						}
-					]
-				}
-			]
+		"Parent": "BuildServer1",
+		"Type": "RelayHat",
+		"Model": "RPi Relay Hat",
+		"Capability": "GPIO",
+		"UseDefaultConfig": true,
+		"Ports": [{
+			"Name": "Port0",
+			"Type": "DIGITAL",
+			"Direction": "OUTPUT",
+			"Channels": [{
+				"ChannelName": "26",
+				"Type": "DIGITAL",
+				"Direction": "OUTPUT",
+				"PinNumber": 0,
+				"DefaultValue": 0,
+				"MinValue": 0,
+				"MaxValue": 1
+			},{
+				"ChannelName": "20",
+				"Type": "DIGITAL",
+				"Direction": "OUTPUT",
+				"PinNumber": 1,
+				"DefaultValue": 0,
+				"MinValue": 0,
+				"MaxValue": 1
+			},{
+				"ChannelName": "21",
+				"Type": "DIGITAL",
+				"Direction": "OUTPUT",
+				"PinNumber": 2,
+				"DefaultValue": 0,
+				"MinValue": 0,
+				"MaxValue": 1
+			}
+		]
+	}]
 ```
 # Troubleshooting
 ## Error: Unable to export GPIO:/sys/class/gpio/export
