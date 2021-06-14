@@ -1,5 +1,7 @@
 # Configuration
 # Setup Instructions
+Install the following dependencies: ```sudo apt install gpsd,libgps-dev,gpsd-clients,python-gps```
+
 If using the GPSD Daemon, add the following to the device startup script:
 
 `log_message "Setting up GPS Receiver..."`\
